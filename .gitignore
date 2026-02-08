@@ -1,0 +1,72 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.env
+.venv/
+venv/
+ENV/
+env/
+
+# =====================
+# Logs & runtime
+# =====================
+*.log
+logs/
+tmp/
+*.pid
+
+# =====================
+# OS files
+# =====================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =====================
+# IDE / Editor
+# =====================
+.vscode/
+.idea/
+*.iml
+
+# =====================
+# Jupyter / Experiments
+# =====================
+.ipynb_checkpoints/
+
+# =====================
+# Docker
+# =====================
+*.tar
+*.gz
+
+# =====================
+# Model / Vector files
+# =====================
+*.faiss
+*.index
+*.meta
+data/
+models/
+
+# =====================
+# Secrets (VERY IMPORTANT)
+# =====================
+*.pem
+*.key
+*.crt
+*.secret
+*.json
+
+# =====================
+# Coverage / Test
+# =====================
+.coverage
+htmlcov/
+.pytest_cache/
